@@ -1,0 +1,13 @@
+/bin/
+/t3-auth-proxy
+/t3-auth-proxy.exe
+config.toml
+.env
+.env.*
+*.env
+*.jar
+*.log
+*.cookie
+*.cookies
+*.tmp
+*.temp

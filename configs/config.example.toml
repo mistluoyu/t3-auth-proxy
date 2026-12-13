@@ -1,0 +1,3 @@
+# Keep the listener on loopback unless access is restricted externally.
+bind = "127.0.0.1:3773"
+upstream = "http://127.0.0.1:3774"
